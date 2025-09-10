@@ -348,7 +348,7 @@ This is a structured Markdown version of your Apple Notes export (`#Ham #links.p
 
 ### Clubs
 - **San Mateo Radio Club (W6UQ)**
-  - [Homepage](San Mateo Radio Club - W6UQ)
+  - [Homepage](http://w6uq.org)
   - [New site](https://sanmateoradio.com)
   - [Calendar (Meetup)](https://www.meetup.com/sanmateoradioclub/events/calendar/)
 - **Palo Alto Amateur Radio Association**
