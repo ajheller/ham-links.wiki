@@ -24,7 +24,7 @@ This is a structured Markdown version of your Apple Notes export (`#Ham #links.p
 - [Part 5: L-Type B with Math](https://www.youtube.com/watch?v=K868P76xqBc)
 
 ### VSWR
-- [Understanding VSWR by Example (PDF)](file:///Users/heller/Downloads/Understanding%20SWR%20by%20Example.pdf)
+- [Understanding VSWR by Example (PDF)](https://www.arrl.org/files/file/Technology/tis/info/pdf/q1106037.pdf)
 - [VSWR Obsession](https://www.qsl.net/4/4z4tl//pub/swr_obsession.pdf)
 
 ### W6BSD’s Pages
