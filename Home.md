@@ -65,10 +65,6 @@ This is a structured Markdown version of your Apple Notes export (`#Ham #links.p
 - [Frank’s Magloop Resource](https://www.nonstopsystems.com/radio/frank_radio_antenna_magloop.htm)
 - [Magloop Calculator](https://miguelvaca.github.io/vk3cpu/magloop.html)
 
----
-
-## 2. Test Equipment & Analyzers
-
 ### Hustler 4-BTV
 - [DX Engineering Instructions (PDF)](https://static.dxengineering.com/global/images/instructions/dxe-btv-inst-ins_pl.pdf)
 
@@ -92,6 +88,10 @@ This is a structured Markdown version of your Apple Notes export (`#Ham #links.p
 - [Slim Jim with 450-ohm Ladder Line](https://www.hamuniverse.com/ke4nu450slimjim.html)
 - [Another Slim Jim](https://www.kc4rcr.com/2m-slim-jim/)
 - [One more (NF4RC)](https://www.nf4rc.club/how-to-docs/antennas/2-meter-slim-jim/)
+
+---
+
+## 2. Test Equipment & Analyzers
 
 ### Antenna Analyzers
 #### RigExpert
